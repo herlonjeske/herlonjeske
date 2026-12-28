@@ -6,4 +6,4 @@ Descobri que tinha diabetes tipo 1 aos 37 anos. Criei o app para a minha rotina 
 
 - **Conheça o projeto:** [glico-jeske-app](https://github.com/herlonjeske/glico-jeske-app)
 - **Participe dos testes:** [glicojeske.pages.dev/participar](https://glicojeske.pages.dev/participar)
-- **Instagram:** [@glicodia](https://www.instagram.com/glicodia/)
+- **Instagram:** [@glicojeske](https://www.instagram.com/glicojeske/)
